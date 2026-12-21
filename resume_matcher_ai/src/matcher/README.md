@@ -1,5 +1,5 @@
 # Resume Matcher AI
-
+Week 1 Task 1 - Repository Bootstrap
 An AI-based Resume Matching System that helps match candidates with suitable job postings.
 
 ## Project Overview
