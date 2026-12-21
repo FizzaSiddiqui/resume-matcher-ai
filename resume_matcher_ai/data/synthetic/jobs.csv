@@ -1,0 +1,61 @@
+job_id,title,required_skills,preferred_skills,created_at
+J001,Junior Data Scientist,"Excel, Power BI, data analysis","Python, NodeJS",2026-11-17
+J002,Machine Learning Engineer,"excel, Problem Solving, NodeJS","powerbi, Data Analysis",2026-10-25
+J003,Business Analyst,"PYTHON, python, sql","Node.js, data analysis",2026-10-27
+J004,Junior Data Scientist,"Power BI, Machine Learning, SQL","Machine Learning, Problem Solving",2026-09-27
+J005,Machine Learning Engineer,"Data Analysis, SQL, machine learning","Communication, python ",2026-08-31
+J006,Python Developer,"Node.js, python , Excel","Node.js, powerbi",2026-07-25
+J007,Python Developer,"python, excel, Data Analysis","data analysis, powerbi",2026-09-22
+J008,Business Analyst,"Machine Learning, Power BI, sql","NodeJS, Communication",2026-11-05
+J009,AI Engineer,"excel, NodeJS, Python","PYTHON, Data Analysis",2026-10-26
+J010,Machine Learning Engineer,"powerbi, Power BI, machine learning","python, Problem Solving",2026-11-04
+J011,Python Developer,"NodeJS, excel, Python","python , data analysis",2026-09-06
+J012,Data Analyst,"machine learning, Data Analysis, Problem Solving","python, Data Analysis",2026-11-23
+J013,Data Analyst,"Problem Solving, Power BI, machine learning","Problem Solving, excel",2026-10-07
+J014,Data Analyst,"Communication, Node.js, Excel","python , SQL",2026-10-09
+J015,AI Engineer,"machine learning, Machine Learning, Problem Solving","SQL, Power BI",2026-11-08
+J016,Python Developer,"Data Analysis, Communication, python","python, Problem Solving",2026-12-30
+J017,Python Developer,"Machine Learning, NodeJS, Node.js","SQL, Communication",2026-09-22
+J018,AI Engineer,"Machine Learning, sql, Data Analysis","excel, Machine Learning",2026-11-08
+J019,Machine Learning Engineer,"Problem Solving, NodeJS, excel","NodeJS, Python",2026-09-23
+J020,Machine Learning Engineer,"python , data analysis, excel","Python, NodeJS",2026-12-15
+J021,Junior Data Scientist,"powerbi, python, NodeJS","sql, Communication",2026-12-06
+J022,Python Developer,"Data Analysis, SQL, powerbi","python, python ",2026-07-05
+J023,Junior Data Scientist,"Node.js, Machine Learning, data analysis","SQL, data analysis",2026-08-22
+J024,AI Engineer,"data analysis, Communication, NodeJS","python, SQL",2026-08-23
+J025,Machine Learning Engineer,"Problem Solving, Machine Learning, NodeJS","Communication, Data Analysis",2026-08-14
+J026,Python Developer,"Node.js, Machine Learning, machine learning","Excel, NodeJS",2026-09-02
+J027,Junior Data Scientist,"Excel, excel, powerbi","excel, Problem Solving",2026-08-23
+J028,Machine Learning Engineer,"NodeJS, Machine Learning, Problem Solving","machine learning, Excel",2026-08-01
+J029,Machine Learning Engineer,"Problem Solving, Data Analysis, Communication","machine learning, SQL",2026-07-11
+J030,Junior Data Scientist,"excel, PYTHON, machine learning","Node.js, Excel",2026-10-31
+J031,Python Developer,"Power BI, Problem Solving, Excel","Problem Solving, Excel",2026-07-28
+J032,Junior Data Scientist,"powerbi, Problem Solving, python","Communication, powerbi",2026-08-29
+J033,Data Analyst,"python, python , data analysis","Machine Learning, NodeJS",2026-12-22
+J034,Business Analyst,"SQL, Python, sql","data analysis, NodeJS",2026-12-14
+J035,Data Analyst,"Power BI, excel, Machine Learning","excel, python",2026-12-14
+J036,Data Analyst,"powerbi, python, sql","data analysis, sql",2026-10-10
+J037,Machine Learning Engineer,"NodeJS, sql, excel","python, Python",2026-11-23
+J038,Business Analyst,"python , Machine Learning, excel","Node.js, Communication",2026-08-04
+J039,Machine Learning Engineer,"Communication, Node.js, Excel","Power BI, python ",2026-08-11
+J040,Machine Learning Engineer,"Node.js, Excel, sql","Python, Machine Learning",2026-11-23
+J041,Machine Learning Engineer,"Power BI, sql, Data Analysis","data analysis, Communication",2026-07-23
+J042,Machine Learning Engineer,"Data Analysis, python , sql","SQL, NodeJS",2026-09-02
+J043,Machine Learning Engineer,"Python, Excel, Data Analysis","powerbi, Node.js",2026-09-23
+J044,Data Analyst,"excel, Python, Excel","machine learning, powerbi",2026-12-18
+J045,Junior Data Scientist,"python , Node.js, excel","sql, Data Analysis",2026-11-06
+J046,Python Developer,"excel, python , Problem Solving","machine learning, powerbi",2026-08-04
+J047,Junior Data Scientist,"NodeJS, SQL, Node.js","machine learning, data analysis",2026-11-18
+J048,Business Analyst,"NodeJS, Power BI, powerbi","PYTHON, Communication",2026-11-13
+J049,Python Developer,"machine learning, PYTHON, python ","python, Communication",2026-11-24
+J050,Business Analyst,"Problem Solving, SQL, sql","Machine Learning, Communication",2026-07-30
+J051,Data Analyst,"Power BI, NodeJS, PYTHON","Communication, Node.js",2026-10-25
+J052,AI Engineer,"SQL, Communication, data analysis","Node.js, python",2026-10-27
+J053,Junior Data Scientist,"excel, Python, Data Analysis","Excel, Python",2026-08-25
+J054,AI Engineer,"PYTHON, python, data analysis","machine learning, PYTHON",2026-07-16
+J055,Python Developer,"PYTHON, NodeJS, python","excel, data analysis",2026-08-04
+J056,Business Analyst,"data analysis, machine learning, Data Analysis","Node.js, Data Analysis",2026-07-21
+J057,AI Engineer,"Problem Solving, SQL, machine learning","python , sql",2026-10-09
+J058,Machine Learning Engineer,"Communication, SQL, powerbi","Python, Problem Solving",2026-10-27
+J059,Business Analyst,"Problem Solving, data analysis, Data Analysis","powerbi, Problem Solving",2026-09-27
+J060,Junior Data Scientist,"SQL, Excel, Power BI","python , python",2026-10-16
